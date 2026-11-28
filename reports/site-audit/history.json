@@ -2230,5 +2230,39 @@
         "failures": []
       }
     ]
+  },
+  {
+    "checkedAt": "2026-11-28T20:06:40.933Z",
+    "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/46184601339",
+    "sites": [
+      {
+        "domain": "frenimi.com",
+        "summary": {
+          "performance": 99,
+          "accessibility": 97,
+          "best-practices": 96,
+          "seo": 100
+        },
+        "performanceRange": [
+          98,
+          99
+        ],
+        "failures": []
+      },
+      {
+        "domain": "omobolajiadeyan.com",
+        "summary": {
+          "performance": 99,
+          "accessibility": 96,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "performanceRange": [
+          99,
+          99
+        ],
+        "failures": []
+      }
+    ]
   }
 ]
