@@ -27,7 +27,7 @@
 
 <div align="center">
 
-**[FreNiMiGuard](#frenimiguard--vulnerability-management-you-can-prove)** · **[Security design](#security-design)** · **[Evidence](#evidence)** · **[Upstream fixes](#merged-upstream-security-fixes)** · **[Tools](#open-source-security-tools)** · **[Contribute](#open-source-contribution-targets)** · **[Contact](#work-with-me)**
+**[Portfolio](https://omobolajiadeyan.com)** · **[FreNiMiGuard](#frenimiguard--vulnerability-management-you-can-prove)** · **[Security design](#security-design)** · **[Evidence](#evidence)** · **[Upstream fixes](#merged-upstream-security-fixes)** · **[Tools](#open-source-security-tools)** · **[Contribute](#open-source-contribution-targets)** · **[Contact](#work-with-me)**
 
 </div>
 
@@ -278,8 +278,9 @@ If you work on application security, vulnerability management, or detection
 engineering, I'd like to compare notes or build something useful together.
 
 <p align="center">
+  <a href="https://omobolajiadeyan.com">Personal portfolio</a> ·
+  <a href="https://omobolajiadeyan.com/projects.html">Projects</a> ·
   <a href="https://frenimiguard.com">FreNiMiGuard</a> ·
-  <a href="https://omobolajiadeyan.com">Website</a> ·
   <a href="https://www.linkedin.com/in/oeadeyan">LinkedIn</a> ·
   <a href="https://dev.to/doidun2">Writing</a> ·
   <a href="https://hackerone.com/doidun">HackerOne</a> ·
