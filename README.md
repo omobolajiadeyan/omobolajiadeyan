@@ -1,3 +1,17 @@
+## Latest verified updates — 30 Nov 2026
+
+- **FreNiMiGuard:** the [product tour](https://frenimiguard.com/resources/product-tour.html) provides a product overview and five sample-workspace walkthroughs covering inventory, findings, prioritisation, remediation, and reporting. The recordings use sample data and do not claim a fresh live-device acceptance test.
+- **Portfolio:** the public [Omobolaji Adeyan portfolio](https://omobolajiadeyan.com) highlights FreNiMiGuard, LearnFolk, Chicago Trading Academy, First Zion Homes, Archived Blueprint, and selected open-source contributions.
+- **Active projects:** FreNiMi Checkers continues to maintain turn handling and passing CI, while PhishGuard AI keeps its browser demo, CLI, REST API, SARIF reporting, and GitHub Marketplace Action visible.
+
+## Open-source contribution targets
+
+- [pip-audit](https://github.com/pypa/pip-audit): Python dependency and vulnerability auditing with good-first-issue candidates in CLI, output formats, and CI workflows.
+- [OWASP Agent Security Regression Harness](https://github.com/OWASP/Agent-Security-Regression-Harness): Python security regression testing for agents and MCP-integrated systems.
+- [AIF360](https://github.com/Trusted-AI/AIF360): AI fairness metrics, bias mitigation, documentation, and Python examples.
+- [Juice Shop](https://github.com/juice-shop/juice-shop): OWASP application security practice with TypeScript and JavaScript contributions.
+- [CISA ScubaGear](https://github.com/cisagov/ScubaGear): Microsoft 365 security assessment automation in PowerShell.
+
 <div align="center">
 
 <img src="assets/profile-banner.svg?v=20261003-2" alt="Omobolaji Adeyan — cybersecurity engineer and security tool builder. Vulnerability management with signed, approved endpoint fixes, plus merged security fixes in CISA, OWASP, and Prowler projects." width="100%" />
