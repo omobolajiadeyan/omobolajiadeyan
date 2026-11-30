@@ -270,3 +270,13 @@ engineering, I'd like to compare notes or build something useful together.
   <a href="https://hackerone.com/doidun">HackerOne</a> ·
   <a href="mailto:omobolaji.adeyan@gmail.com">Email</a>
 </p>
+
+
+---
+
+## Current focus — 30 Nov 2026
+
+- **AI security:** agent, MCP, LLM, regression-testing, and signed-action hardening.
+- **Python:** CVE intelligence, vulnerability management, detection, and security automation.
+- **TypeScript and JavaScript:** security-focused web tools, developer tooling, and user interfaces.
+- **Open source:** practical fixes with reproducible tests, evidence, and clear limitations.
