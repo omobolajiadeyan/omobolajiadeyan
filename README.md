@@ -27,7 +27,7 @@
 
 <div align="center">
 
-**[FreNiMiGuard](#frenimiguard--vulnerability-management-you-can-prove)** · **[Security design](#security-design)** · **[Evidence](#evidence)** · **[Upstream fixes](#merged-upstream-security-fixes)** · **[Tools](#open-source-security-tools)** · **[Contact](#work-with-me)**
+**[FreNiMiGuard](#frenimiguard--vulnerability-management-you-can-prove)** · **[Security design](#security-design)** · **[Evidence](#evidence)** · **[Upstream fixes](#merged-upstream-security-fixes)** · **[Tools](#open-source-security-tools)** · **[Contribute](#open-source-contribution-targets)** · **[Contact](#work-with-me)**
 
 </div>
 
@@ -63,6 +63,7 @@ become NIST 800-53 and OSCAL evidence.
 
 <p align="center">
   <strong><a href="https://frenimiguard.com">Visit the live product</a></strong> ·
+  <strong><a href="https://frenimiguard.com/resources/product-tour.html">Watch the product tour</a></strong> ·
   <strong><a href="reports/frenimiguard/PROJECT_EVIDENCE.md">Read the evidence record</a></strong>
 </p>
 
@@ -184,6 +185,20 @@ is a quick filtered NVD feed
 ([evidence](https://github.com/omobolajiadeyan/cve-dashboard/blob/main/docs/PROJECT_EVIDENCE.md));
 [VulnGPT](https://github.com/omobolajiadeyan/vulngpt) turns an individual CVE
 into triage and remediation guidance.
+
+---
+
+## Open-source contribution targets
+
+Active projects that fit the profile's Python, TypeScript, JavaScript, AI, and application-security work:
+
+| Project | Why it fits | Start here |
+|---|---|---|
+| [pip-audit](https://github.com/pypa/pip-audit) | Dependency auditing and Python supply-chain security | [Good first issues](https://github.com/pypa/pip-audit/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) |
+| [OWASP Agent Security Regression Harness](https://github.com/OWASP/Agent-Security-Regression-Harness) | Agent, MCP, and AI-security regression testing | [Open issues](https://github.com/OWASP/Agent-Security-Regression-Harness/issues) |
+| [AIF360](https://github.com/Trusted-AI/AIF360) | AI fairness, bias detection, mitigation, and Python examples | [Help wanted](https://github.com/Trusted-AI/AIF360/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) |
+| [Juice Shop](https://github.com/juice-shop/juice-shop) | OWASP application security with JavaScript and TypeScript | [Open issues](https://github.com/juice-shop/juice-shop/issues) |
+| [CISA ScubaGear](https://github.com/cisagov/ScubaGear) | M365 security assessment automation in PowerShell | [Open issues](https://github.com/cisagov/ScubaGear/issues) |
 
 ---
 
