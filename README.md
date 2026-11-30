@@ -280,3 +280,22 @@ engineering, I'd like to compare notes or build something useful together.
 - **Python:** CVE intelligence, vulnerability management, detection, and security automation.
 - **TypeScript and JavaScript:** security-focused web tools, developer tooling, and user interfaces.
 - **Open source:** practical fixes with reproducible tests, evidence, and clear limitations.
+
+
+---
+
+## Latest verified updates — 30 Nov 2026
+
+- **FreNiMiGuard:** the [product tour](https://frenimiguard.com/resources/product-tour.html) now provides a product overview and five sample-workspace walkthroughs covering inventory, findings, prioritisation, remediation, and reporting. Recordings use sample data and do not claim a fresh live-device acceptance test.
+- **Portfolio:** the public [Omobolaji Adeyan portfolio](https://omobolajiadeyan.com) highlights FreNiMiGuard, LearnFolk, Chicago Trading Academy, First Zion Homes, Archived Blueprint, and selected open-source contributions.
+- **Active projects:** FreNiMi Checkers continues to maintain turn handling and passing CI, while PhishGuard AI keeps its browser demo, CLI, REST API, SARIF reporting, and GitHub Marketplace Action visible.
+
+## Open-source contribution targets
+
+These are active projects that match the profile's Python, TypeScript, AI, and security interests:
+
+- [pip-audit](https://github.com/pypa/pip-audit): Python dependency and vulnerability auditing with active good-first-issue candidates in CLI, output formats, and CI workflows.
+- [OWASP Agent Security Regression Harness](https://github.com/OWASP/Agent-Security-Regression-Harness): executable security regression testing for agentic applications and MCP-integrated systems.
+- [AIF360](https://github.com/Trusted-AI/AIF360): fairness metrics, bias mitigation, documentation, and Python examples for trusted AI.
+- [Juice Shop](https://github.com/juice-shop/juice-shop): OWASP application-security practice and TypeScript/JavaScript contribution opportunities.
+- [CISA ScubaGear](https://github.com/cisagov/ScubaGear): Microsoft 365 security assessment automation in PowerShell.
