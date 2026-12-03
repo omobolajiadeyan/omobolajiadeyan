@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-02T10:55:53.973Z",
-  "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/46866033626",
+  "checkedAt": "2026-12-03T15:05:27.812Z",
+  "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/47134198851",
   "method": "Three sequential mobile Lighthouse runs per homepage; median performance, other categories from the median-performance run.",
   "sites": [
     {
@@ -392,7 +392,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1512.6365,
+          "lcpMs": 1474.6565,
           "tbtMs": 0,
           "cls": 0
         },
@@ -404,7 +404,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1520.7095,
+          "lcpMs": 1468.4995,
           "tbtMs": 0,
           "cls": 0
         },
@@ -416,7 +416,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1576.414,
+          "lcpMs": 1476.862,
           "tbtMs": 0,
           "cls": 0
         }
@@ -506,9 +506,9 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1298.528,
+          "lcpMs": 1298.472,
           "tbtMs": 0,
-          "cls": 0.000924609108877364
+          "cls": 0.0018759114452518212
         },
         {
           "run": 2,
@@ -518,9 +518,9 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1154,
+          "lcpMs": 1103.6195,
           "tbtMs": 0,
-          "cls": 0.0018759114452518212
+          "cls": 0.00183089596346655
         },
         {
           "run": 3,
@@ -530,9 +530,9 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1146.414,
+          "lcpMs": 1108.4555,
           "tbtMs": 0,
-          "cls": 0.0018759114452518212
+          "cls": 0.00183089596346655
         }
       ],
       "summary": {
