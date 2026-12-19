@@ -213,6 +213,14 @@ deployment.
 
 ## Recent project updates
 
+- **[FreNiMiHealth](https://github.com/omobolajiadeyan/frenimihealth):** added
+  an encrypted nightly backup workflow, restore verification, and uptime
+  monitoring. PR [#7](https://github.com/omobolajiadeyan/frenimihealth/pull/7)
+  is open and passing checks.
+- **[LearnFolk](https://github.com/omobolajiadeyan/learnfolk):** added bounded
+  backup execution with retries and a dated backup log. PR
+  [#36](https://github.com/omobolajiadeyan/learnfolk/pull/36) is open and
+  passing release checks.
 - **[FreNiMiGuard](https://github.com/omobolajiadeyan/frenimiguard):** recorded
   production server hardening and corrected the pricing section's sticky-header
   offset ([#2](https://github.com/omobolajiadeyan/frenimiguard/pull/2),
