@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-19T17:07:53.828Z",
-  "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/50515169241",
+  "checkedAt": "2026-12-20T17:21:28.974Z",
+  "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/50656006234",
   "method": "Three sequential mobile Lighthouse runs per homepage; median performance, other categories from the median-performance run.",
   "sites": [
     {
@@ -412,7 +412,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1530.6554999999998,
+          "lcpMs": 1458.816,
           "tbtMs": 0,
           "cls": 0
         },
@@ -424,20 +424,20 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1547.3105,
-          "tbtMs": 40,
+          "lcpMs": 1453.152,
+          "tbtMs": 0,
           "cls": 0
         },
         {
           "run": 3,
           "scores": {
-            "performance": 72,
+            "performance": 100,
             "accessibility": 97,
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1584.298,
-          "tbtMs": 1439.9999999999998,
+          "lcpMs": 1451.8319999999999,
+          "tbtMs": 0,
           "cls": 0
         }
       ],
@@ -448,7 +448,7 @@
         "seo": 100
       },
       "performanceRange": [
-        72,
+        100,
         100
       ]
     },
@@ -526,9 +526,9 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1277.914,
+          "lcpMs": 1233.6979999999999,
           "tbtMs": 0,
-          "cls": 0
+          "cls": 0.0018759114452518212
         },
         {
           "run": 2,
@@ -538,9 +538,9 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1354.5845,
+          "lcpMs": 1079.0135,
           "tbtMs": 0,
-          "cls": 0
+          "cls": 0.0018759114452518212
         },
         {
           "run": 3,
@@ -550,9 +550,9 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1299.7335,
+          "lcpMs": 1530.759,
           "tbtMs": 0,
-          "cls": 0
+          "cls": 0.0018759114452518212
         }
       ],
       "summary": {
