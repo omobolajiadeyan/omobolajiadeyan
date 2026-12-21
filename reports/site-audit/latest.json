@@ -1,11 +1,14 @@
 {
-  "checkedAt": "2026-12-20T17:21:28.974Z",
-  "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/50656006234",
+  "checkedAt": "2026-12-21T21:05:28.399Z",
+  "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/50898718080",
   "method": "Three sequential mobile Lighthouse runs per homepage; median performance, other categories from the median-performance run.",
   "sites": [
     {
       "domain": "frenimi.com",
-      "failures": [],
+      "failures": [
+        "Browser 390px: Horizontal overflow",
+        "Browser 1440px: Expected values to be strictly equal:\n\n0 !== 1\n"
+      ],
       "http": [
         {
           "url": "https://frenimi.com/about.html",
@@ -383,6 +386,31 @@
           "finalUrl": "https://frenimi.com/work.html"
         },
         {
+          "url": "https://frenimi.com/tools/worksheets/video-size.html",
+          "status": 200,
+          "finalUrl": "https://frenimi.com/tools/worksheets/video-size.html"
+        },
+        {
+          "url": "https://frenimi.com/tools/worksheets/tempo-practice.html",
+          "status": 200,
+          "finalUrl": "https://frenimi.com/tools/worksheets/tempo-practice.html"
+        },
+        {
+          "url": "https://frenimi.com/tools/worksheets/pdf-size.html",
+          "status": 200,
+          "finalUrl": "https://frenimi.com/tools/worksheets/pdf-size.html"
+        },
+        {
+          "url": "https://frenimi.com/tools/worksheets/web-images.html",
+          "status": 200,
+          "finalUrl": "https://frenimi.com/tools/worksheets/web-images.html"
+        },
+        {
+          "url": "https://frenimi.com/tools/worksheets/qr-print.html",
+          "status": 200,
+          "finalUrl": "https://frenimi.com/tools/worksheets/qr-print.html"
+        },
+        {
           "url": "https://frenimi.com/robots.txt",
           "status": 200,
           "finalUrl": "https://frenimi.com/robots.txt"
@@ -396,11 +424,13 @@
       "interactions": [
         {
           "width": 390,
-          "passed": true
+          "passed": false,
+          "error": "Horizontal overflow"
         },
         {
           "width": 1440,
-          "passed": true
+          "passed": false,
+          "error": "Expected values to be strictly equal:\n\n0 !== 1\n"
         }
       ],
       "lighthouse": [
@@ -412,7 +442,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1458.816,
+          "lcpMs": 1569.9415,
           "tbtMs": 0,
           "cls": 0
         },
@@ -424,7 +454,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1453.152,
+          "lcpMs": 1545.6225,
           "tbtMs": 0,
           "cls": 0
         },
@@ -436,7 +466,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1451.8319999999999,
+          "lcpMs": 1562.8135,
           "tbtMs": 0,
           "cls": 0
         }
@@ -454,7 +484,10 @@
     },
     {
       "domain": "omobolajiadeyan.com",
-      "failures": [],
+      "failures": [
+        "Browser 390px: Expected values to be strictly equal:\n\n0 !== 1\n",
+        "Browser 1440px: Expected values to be strictly equal:\n\n0 !== 1\n"
+      ],
       "http": [
         {
           "url": "https://omobolajiadeyan.com/",
@@ -510,11 +543,13 @@
       "interactions": [
         {
           "width": 390,
-          "passed": true
+          "passed": false,
+          "error": "Expected values to be strictly equal:\n\n0 !== 1\n"
         },
         {
           "width": 1440,
-          "passed": true
+          "passed": false,
+          "error": "Expected values to be strictly equal:\n\n0 !== 1\n"
         }
       ],
       "lighthouse": [
@@ -526,9 +561,9 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1233.6979999999999,
+          "lcpMs": 1383.8035,
           "tbtMs": 0,
-          "cls": 0.0018759114452518212
+          "cls": 0
         },
         {
           "run": 2,
@@ -538,9 +573,9 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1079.0135,
+          "lcpMs": 1366.7555,
           "tbtMs": 0,
-          "cls": 0.0018759114452518212
+          "cls": 0
         },
         {
           "run": 3,
@@ -550,9 +585,9 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1530.759,
+          "lcpMs": 1357.7675,
           "tbtMs": 0,
-          "cls": 0.0018759114452518212
+          "cls": 0
         }
       ],
       "summary": {
