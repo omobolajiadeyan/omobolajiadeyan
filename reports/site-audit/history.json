@@ -3040,5 +3040,33 @@
         ]
       }
     ]
+  },
+  {
+    "checkedAt": "2026-12-23T19:01:19.675Z",
+    "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/51413290190",
+    "sites": [
+      {
+        "domain": "frenimi.com",
+        "failures": [
+          "fetch failed",
+          "Browser 390px: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://frenimi.com/\", waiting until \"networkidle\"\n",
+          "Browser 1440px: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://frenimi.com/\", waiting until \"networkidle\"\n",
+          "Lighthouse run 1: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)",
+          "Lighthouse run 2: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)",
+          "Lighthouse run 3: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)"
+        ]
+      },
+      {
+        "domain": "omobolajiadeyan.com",
+        "failures": [
+          "fetch failed",
+          "Browser 390px: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://omobolajiadeyan.com/\", waiting until \"networkidle\"\n",
+          "Browser 1440px: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://omobolajiadeyan.com/\", waiting until \"networkidle\"\n",
+          "Lighthouse run 1: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)",
+          "Lighthouse run 2: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)",
+          "Lighthouse run 3: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)"
+        ]
+      }
+    ]
   }
 ]
