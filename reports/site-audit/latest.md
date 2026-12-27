@@ -1,12 +1,12 @@
 ### Daily live-site checks
 
-Last checked: **2026-12-26 17:41:16 UTC**. Scheduled daily at 12:17 UTC.
+Last checked: **2026-12-27 18:05:17 UTC**. Scheduled daily at 12:17 UTC.
 
 | Live site | HTTP checks | Browser checks | Performance¹ | Accessibility | Best practices | SEO |
 |---|---:|---|---:|---:|---:|---:|
-| [frenimi.com](https://frenimi.com/) | 89/89 | Passed | 100 | 97 | 96 | 100 |
+| [frenimi.com](https://frenimi.com/) | 90/90 | Passed | 100 | 97 | 96 | 100 |
 | [omobolajiadeyan.com](https://omobolajiadeyan.com/) | 10/10 | Passed | 100 | 96 | 100 | 100 |
 
 ¹ Median of three mobile Lighthouse runs. Lab scores vary; these are not search rankings, real-user Core Web Vitals, or a full accessibility/security audit.
 
-[Latest data](reports/site-audit/latest.json) · [90-run history](reports/site-audit/history.json) · [Workflow and detailed artifacts](https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/51984114728)
+[Latest data](reports/site-audit/latest.json) · [90-run history](reports/site-audit/history.json) · [Workflow and detailed artifacts](https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/52149542053)

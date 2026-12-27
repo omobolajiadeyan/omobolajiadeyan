@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-26T17:41:16.181Z",
-  "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/51984114728",
+  "checkedAt": "2026-12-27T18:05:17.606Z",
+  "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/52149542053",
   "method": "Three sequential mobile Lighthouse runs per homepage; median performance, other categories from the median-performance run.",
   "sites": [
     {
@@ -363,6 +363,11 @@
           "finalUrl": "https://frenimi.com/tools/rotate-pdf.html"
         },
         {
+          "url": "https://frenimi.com/tools/batch-pdf.html",
+          "status": 200,
+          "finalUrl": "https://frenimi.com/tools/batch-pdf.html"
+        },
+        {
           "url": "https://frenimi.com/tools/sign-pdf.html",
           "status": 200,
           "finalUrl": "https://frenimi.com/tools/sign-pdf.html"
@@ -472,7 +477,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1475.4335,
+          "lcpMs": 1506.6979999999999,
           "tbtMs": 0,
           "cls": 0
         },
@@ -484,8 +489,8 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1481.461,
-          "tbtMs": 2,
+          "lcpMs": 1533.4795,
+          "tbtMs": 0,
           "cls": 0
         },
         {
@@ -496,7 +501,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1497.3405,
+          "lcpMs": 1548.6945,
           "tbtMs": 0,
           "cls": 0
         }
@@ -586,9 +591,9 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1274.498,
+          "lcpMs": 1347.529,
           "tbtMs": 0,
-          "cls": 0.0018759114452518212
+          "cls": 0
         },
         {
           "run": 2,
@@ -598,9 +603,9 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1266.5610000000001,
+          "lcpMs": 1321.06,
           "tbtMs": 0,
-          "cls": 0.0018759114452518212
+          "cls": 0
         },
         {
           "run": 3,
@@ -610,9 +615,9 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1267.396,
+          "lcpMs": 1350.057,
           "tbtMs": 0,
-          "cls": 0.0018759114452518212
+          "cls": 0.00001227694957780122
         }
       ],
       "summary": {
