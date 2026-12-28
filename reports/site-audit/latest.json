@@ -1,11 +1,14 @@
 {
-  "checkedAt": "2026-12-27T18:05:17.606Z",
-  "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/52149542053",
+  "checkedAt": "2026-12-28T22:30:57.049Z",
+  "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/52399453380",
   "method": "Three sequential mobile Lighthouse runs per homepage; median performance, other categories from the median-performance run.",
   "sites": [
     {
       "domain": "frenimi.com",
-      "failures": [],
+      "failures": [
+        "Browser 390px: Horizontal overflow",
+        "Browser 1440px: Expected values to be strictly equal:\n\n0 !== 1\n"
+      ],
       "http": [
         {
           "url": "https://frenimi.com/about.html",
@@ -83,6 +86,11 @@
           "finalUrl": "https://frenimi.com/guides/editorial-standards.html"
         },
         {
+          "url": "https://frenimi.com/guides/excel-to-pdf-one-page-guide.html",
+          "status": 200,
+          "finalUrl": "https://frenimi.com/guides/excel-to-pdf-one-page-guide.html"
+        },
+        {
           "url": "https://frenimi.com/guides/free-vs-paid-pdf-tools.html",
           "status": 200,
           "finalUrl": "https://frenimi.com/guides/free-vs-paid-pdf-tools.html"
@@ -123,6 +131,11 @@
           "finalUrl": "https://frenimi.com/guides/pdf-metadata-privacy.html"
         },
         {
+          "url": "https://frenimi.com/guides/powerpoint-to-pdf-guide.html",
+          "status": 200,
+          "finalUrl": "https://frenimi.com/guides/powerpoint-to-pdf-guide.html"
+        },
+        {
           "url": "https://frenimi.com/guides/private-pdf-workflow.html",
           "status": 200,
           "finalUrl": "https://frenimi.com/guides/private-pdf-workflow.html"
@@ -146,6 +159,11 @@
           "url": "https://frenimi.com/guides/what-is-frenimi.html",
           "status": 200,
           "finalUrl": "https://frenimi.com/guides/what-is-frenimi.html"
+        },
+        {
+          "url": "https://frenimi.com/guides/word-to-pdf-guide.html",
+          "status": 200,
+          "finalUrl": "https://frenimi.com/guides/word-to-pdf-guide.html"
         },
         {
           "url": "https://frenimi.com/",
@@ -198,6 +216,11 @@
           "finalUrl": "https://frenimi.com/tools/barcode-generator.html"
         },
         {
+          "url": "https://frenimi.com/tools/batch-pdf.html",
+          "status": 200,
+          "finalUrl": "https://frenimi.com/tools/batch-pdf.html"
+        },
+        {
           "url": "https://frenimi.com/tools/compare-pdf.html",
           "status": 200,
           "finalUrl": "https://frenimi.com/tools/compare-pdf.html"
@@ -221,6 +244,11 @@
           "url": "https://frenimi.com/tools/excel-to-csv.html",
           "status": 200,
           "finalUrl": "https://frenimi.com/tools/excel-to-csv.html"
+        },
+        {
+          "url": "https://frenimi.com/tools/excel-to-pdf.html",
+          "status": 200,
+          "finalUrl": "https://frenimi.com/tools/excel-to-pdf.html"
         },
         {
           "url": "https://frenimi.com/tools/extract-pdf-pages.html",
@@ -338,6 +366,11 @@
           "finalUrl": "https://frenimi.com/tools/pdf-to-word.html"
         },
         {
+          "url": "https://frenimi.com/tools/powerpoint-to-pdf.html",
+          "status": 200,
+          "finalUrl": "https://frenimi.com/tools/powerpoint-to-pdf.html"
+        },
+        {
           "url": "https://frenimi.com/tools/pricing.html",
           "status": 200,
           "finalUrl": "https://frenimi.com/tools/pricing.html"
@@ -361,11 +394,6 @@
           "url": "https://frenimi.com/tools/rotate-pdf.html",
           "status": 200,
           "finalUrl": "https://frenimi.com/tools/rotate-pdf.html"
-        },
-        {
-          "url": "https://frenimi.com/tools/batch-pdf.html",
-          "status": 200,
-          "finalUrl": "https://frenimi.com/tools/batch-pdf.html"
         },
         {
           "url": "https://frenimi.com/tools/sign-pdf.html",
@@ -406,6 +434,11 @@
           "url": "https://frenimi.com/tools/word-counter.html",
           "status": 200,
           "finalUrl": "https://frenimi.com/tools/word-counter.html"
+        },
+        {
+          "url": "https://frenimi.com/tools/word-to-pdf.html",
+          "status": 200,
+          "finalUrl": "https://frenimi.com/tools/word-to-pdf.html"
         },
         {
           "url": "https://frenimi.com/tools/worksheets/pdf-size.html",
@@ -461,11 +494,13 @@
       "interactions": [
         {
           "width": 390,
-          "passed": true
+          "passed": false,
+          "error": "Horizontal overflow"
         },
         {
           "width": 1440,
-          "passed": true
+          "passed": false,
+          "error": "Expected values to be strictly equal:\n\n0 !== 1\n"
         }
       ],
       "lighthouse": [
@@ -477,7 +512,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1506.6979999999999,
+          "lcpMs": 1587.1599999999999,
           "tbtMs": 0,
           "cls": 0
         },
@@ -489,7 +524,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1533.4795,
+          "lcpMs": 1547.742,
           "tbtMs": 0,
           "cls": 0
         },
@@ -501,7 +536,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1548.6945,
+          "lcpMs": 1521.813,
           "tbtMs": 0,
           "cls": 0
         }
@@ -519,7 +554,10 @@
     },
     {
       "domain": "omobolajiadeyan.com",
-      "failures": [],
+      "failures": [
+        "Browser 390px: Expected values to be strictly equal:\n\n0 !== 1\n",
+        "Browser 1440px: Expected values to be strictly equal:\n\n0 !== 1\n"
+      ],
       "http": [
         {
           "url": "https://omobolajiadeyan.com/",
@@ -562,6 +600,16 @@
           "finalUrl": "https://omobolajiadeyan.com/privacy.html"
         },
         {
+          "url": "https://omobolajiadeyan.com/case-phishguard.html",
+          "status": 200,
+          "finalUrl": "https://omobolajiadeyan.com/case-phishguard.html"
+        },
+        {
+          "url": "https://omobolajiadeyan.com/case-frenimiguard.html",
+          "status": 200,
+          "finalUrl": "https://omobolajiadeyan.com/case-frenimiguard.html"
+        },
+        {
           "url": "https://omobolajiadeyan.com/robots.txt",
           "status": 200,
           "finalUrl": "https://omobolajiadeyan.com/robots.txt"
@@ -575,11 +623,13 @@
       "interactions": [
         {
           "width": 390,
-          "passed": true
+          "passed": false,
+          "error": "Expected values to be strictly equal:\n\n0 !== 1\n"
         },
         {
           "width": 1440,
-          "passed": true
+          "passed": false,
+          "error": "Expected values to be strictly equal:\n\n0 !== 1\n"
         }
       ],
       "lighthouse": [
@@ -591,7 +641,7 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1347.529,
+          "lcpMs": 1364.661,
           "tbtMs": 0,
           "cls": 0
         },
@@ -603,7 +653,7 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1321.06,
+          "lcpMs": 1347.3195,
           "tbtMs": 0,
           "cls": 0
         },
@@ -615,9 +665,9 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1350.057,
+          "lcpMs": 1358.0405,
           "tbtMs": 0,
-          "cls": 0.00001227694957780122
+          "cls": 0
         }
       ],
       "summary": {

@@ -1,39 +1,5 @@
 [
   {
-    "checkedAt": "2026-10-01T09:11:06.153Z",
-    "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/36840990852",
-    "sites": [
-      {
-        "domain": "frenimi.com",
-        "summary": {
-          "performance": 100,
-          "accessibility": 100,
-          "best-practices": 100,
-          "seo": 100
-        },
-        "performanceRange": [
-          100,
-          100
-        ],
-        "failures": []
-      },
-      {
-        "domain": "omobolajiadeyan.com",
-        "summary": {
-          "performance": 100,
-          "accessibility": 100,
-          "best-practices": 100,
-          "seo": 100
-        },
-        "performanceRange": [
-          100,
-          100
-        ],
-        "failures": []
-      }
-    ]
-  },
-  {
     "checkedAt": "2026-10-01T18:26:53.662Z",
     "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/36906812613",
     "sites": [
@@ -3128,6 +3094,46 @@
           100
         ],
         "failures": []
+      }
+    ]
+  },
+  {
+    "checkedAt": "2026-12-28T22:30:57.049Z",
+    "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/52399453380",
+    "sites": [
+      {
+        "domain": "frenimi.com",
+        "summary": {
+          "performance": 100,
+          "accessibility": 97,
+          "best-practices": 96,
+          "seo": 100
+        },
+        "performanceRange": [
+          100,
+          100
+        ],
+        "failures": [
+          "Browser 390px: Horizontal overflow",
+          "Browser 1440px: Expected values to be strictly equal:\n\n0 !== 1\n"
+        ]
+      },
+      {
+        "domain": "omobolajiadeyan.com",
+        "summary": {
+          "performance": 100,
+          "accessibility": 96,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "performanceRange": [
+          100,
+          100
+        ],
+        "failures": [
+          "Browser 390px: Expected values to be strictly equal:\n\n0 !== 1\n",
+          "Browser 1440px: Expected values to be strictly equal:\n\n0 !== 1\n"
+        ]
       }
     ]
   }
