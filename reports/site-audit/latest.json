@@ -1,14 +1,11 @@
 {
-  "checkedAt": "2026-12-28T22:30:57.049Z",
-  "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/52399453380",
+  "checkedAt": "2026-12-29T19:59:35.734Z",
+  "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/52601957021",
   "method": "Three sequential mobile Lighthouse runs per homepage; median performance, other categories from the median-performance run.",
   "sites": [
     {
       "domain": "frenimi.com",
-      "failures": [
-        "Browser 390px: Horizontal overflow",
-        "Browser 1440px: Expected values to be strictly equal:\n\n0 !== 1\n"
-      ],
+      "failures": [],
       "http": [
         {
           "url": "https://frenimi.com/about.html",
@@ -494,13 +491,11 @@
       "interactions": [
         {
           "width": 390,
-          "passed": false,
-          "error": "Horizontal overflow"
+          "passed": true
         },
         {
           "width": 1440,
-          "passed": false,
-          "error": "Expected values to be strictly equal:\n\n0 !== 1\n"
+          "passed": true
         }
       ],
       "lighthouse": [
@@ -512,7 +507,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1587.1599999999999,
+          "lcpMs": 1482.4299999999998,
           "tbtMs": 0,
           "cls": 0
         },
@@ -524,7 +519,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1547.742,
+          "lcpMs": 1445.438,
           "tbtMs": 0,
           "cls": 0
         },
@@ -536,7 +531,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1521.813,
+          "lcpMs": 1444.658,
           "tbtMs": 0,
           "cls": 0
         }
@@ -554,10 +549,7 @@
     },
     {
       "domain": "omobolajiadeyan.com",
-      "failures": [
-        "Browser 390px: Expected values to be strictly equal:\n\n0 !== 1\n",
-        "Browser 1440px: Expected values to be strictly equal:\n\n0 !== 1\n"
-      ],
+      "failures": [],
       "http": [
         {
           "url": "https://omobolajiadeyan.com/",
@@ -623,39 +615,37 @@
       "interactions": [
         {
           "width": 390,
-          "passed": false,
-          "error": "Expected values to be strictly equal:\n\n0 !== 1\n"
+          "passed": true
         },
         {
           "width": 1440,
-          "passed": false,
-          "error": "Expected values to be strictly equal:\n\n0 !== 1\n"
+          "passed": true
         }
       ],
       "lighthouse": [
         {
           "run": 1,
           "scores": {
-            "performance": 100,
+            "performance": 99,
             "accessibility": 96,
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1364.661,
-          "tbtMs": 0,
-          "cls": 0
+          "lcpMs": 1669.8665,
+          "tbtMs": 16,
+          "cls": 0.003883042195710859
         },
         {
           "run": 2,
           "scores": {
-            "performance": 100,
+            "performance": 99,
             "accessibility": 96,
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1347.3195,
+          "lcpMs": 1667.1615000000002,
           "tbtMs": 0,
-          "cls": 0
+          "cls": 0.003883042195710859
         },
         {
           "run": 3,
@@ -665,19 +655,19 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1358.0405,
+          "lcpMs": 1226.3674999999998,
           "tbtMs": 0,
-          "cls": 0
+          "cls": 0.003883042195710859
         }
       ],
       "summary": {
-        "performance": 100,
+        "performance": 99,
         "accessibility": 96,
         "best-practices": 100,
         "seo": 100
       },
       "performanceRange": [
-        100,
+        99,
         100
       ]
     }

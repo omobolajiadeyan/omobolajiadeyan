@@ -1,39 +1,5 @@
 [
   {
-    "checkedAt": "2026-10-01T18:26:53.662Z",
-    "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/36906812613",
-    "sites": [
-      {
-        "domain": "frenimi.com",
-        "summary": {
-          "performance": 100,
-          "accessibility": 100,
-          "best-practices": 100,
-          "seo": 100
-        },
-        "performanceRange": [
-          100,
-          100
-        ],
-        "failures": []
-      },
-      {
-        "domain": "omobolajiadeyan.com",
-        "summary": {
-          "performance": 100,
-          "accessibility": 100,
-          "best-practices": 100,
-          "seo": 100
-        },
-        "performanceRange": [
-          100,
-          100
-        ],
-        "failures": []
-      }
-    ]
-  },
-  {
     "checkedAt": "2026-10-02T17:53:17.913Z",
     "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/37043681573",
     "sites": [
@@ -3134,6 +3100,40 @@
           "Browser 390px: Expected values to be strictly equal:\n\n0 !== 1\n",
           "Browser 1440px: Expected values to be strictly equal:\n\n0 !== 1\n"
         ]
+      }
+    ]
+  },
+  {
+    "checkedAt": "2026-12-29T19:59:35.734Z",
+    "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/52601957021",
+    "sites": [
+      {
+        "domain": "frenimi.com",
+        "summary": {
+          "performance": 100,
+          "accessibility": 97,
+          "best-practices": 96,
+          "seo": 100
+        },
+        "performanceRange": [
+          100,
+          100
+        ],
+        "failures": []
+      },
+      {
+        "domain": "omobolajiadeyan.com",
+        "summary": {
+          "performance": 99,
+          "accessibility": 96,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "performanceRange": [
+          99,
+          100
+        ],
+        "failures": []
       }
     ]
   }
