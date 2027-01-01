@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-31T19:52:45.878Z",
-  "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/53028613274",
+  "checkedAt": "2027-01-01T19:55:54.915Z",
+  "runUrl": "https://github.com/omobolajiadeyan/omobolajiadeyan/actions/runs/53190935309",
   "method": "Three sequential mobile Lighthouse runs per homepage; median performance, other categories from the median-performance run.",
   "sites": [
     {
@@ -507,7 +507,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1451.388,
+          "lcpMs": 1591.547,
           "tbtMs": 0,
           "cls": 0
         },
@@ -519,7 +519,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1446.096,
+          "lcpMs": 1486.58,
           "tbtMs": 0,
           "cls": 0
         },
@@ -531,7 +531,7 @@
             "best-practices": 96,
             "seo": 100
           },
-          "lcpMs": 1448.946,
+          "lcpMs": 1491.1860000000001,
           "tbtMs": 0,
           "cls": 0
         }
@@ -626,14 +626,14 @@
         {
           "run": 1,
           "scores": {
-            "performance": 99,
+            "performance": 100,
             "accessibility": 96,
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1675.484,
-          "tbtMs": 65,
-          "cls": 0.003883042195710859
+          "lcpMs": 1152.9475,
+          "tbtMs": 0,
+          "cls": 0.00369096849536931
         },
         {
           "run": 2,
@@ -643,8 +643,8 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1361.4075,
-          "tbtMs": 31,
+          "lcpMs": 1161.151,
+          "tbtMs": 0,
           "cls": 0.0037032454449471112
         },
         {
@@ -655,9 +655,9 @@
             "best-practices": 100,
             "seo": 100
           },
-          "lcpMs": 1361.6625,
-          "tbtMs": 30.5,
-          "cls": 0.0037032454449471112
+          "lcpMs": 1207.5695,
+          "tbtMs": 0.5,
+          "cls": 0
         }
       ],
       "summary": {
@@ -667,7 +667,7 @@
         "seo": 100
       },
       "performanceRange": [
-        99,
+        100,
         100
       ]
     }
